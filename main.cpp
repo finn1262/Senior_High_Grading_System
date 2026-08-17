@@ -94,22 +94,14 @@ int main()
     cout << "Final Grade: " << fg << endl;
     cout << "Remark: ";
 
-    if (fg >= 101) {cout << "Overflow";
-    }
-    if (fg >= 95 && fg <= 100) {cout << "Exellent";
-    }
-    if (fg >= 90 && fg <= 94)  { cout << "Very Good";
-    }
-    if (fg >= 85 && fg <= 89) { cout << "Good";
-    }
-    if (fg >= 80 && fg <= 84) { cout << "Statisfactory";
-    }
-    if (fg >= 75 && fg <= 79) { cout << "Needs Improvement";
-    }
-    if (fg >= 60 && fg <= 74) { cout << "Failed";
-    }
-    if (fg >= 1 && fg <=59) { cout << "Not a valid Grade";
-    }
+    if (fg >= 101) {cout << "Overflow";}
+    if (fg >= 95 && fg <= 100) {cout << "Exellent";}
+    if (fg >= 90 && fg <= 94)  { cout << "Very Good";}
+    if (fg >= 85 && fg <= 89) { cout << "Good";}
+    if (fg >= 80 && fg <= 84) { cout << "Statisfactory";}
+    if (fg >= 75 && fg <= 79) { cout << "Needs Improvement";}
+    if (fg >= 60 && fg <= 74) { cout << "Failed";}
+    if (fg >= 1 && fg <=59) { cout << "Not a valid Grade";}
 
     cout << endl;
     cout << "-----------------------------" << endl;
